@@ -382,7 +382,6 @@ curl -X POST "http://localhost:8002/summarize/44" \
 ⏳ Real-time collaboration  
 ⏳ Advanced trend visualization (lab value graphs)  
 ⏳ Temporal filtering ("most recent" vs "baseline")  
-⏳ Cloud-based backup (encrypted, hospital-approved)  
 
 ## Compliance & Privacy
 
